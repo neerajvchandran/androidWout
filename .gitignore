@@ -1,0 +1,36 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local signing files and credentials
+*.jks
+*.keystore
+*.p12
+keystore.properties
+secrets.properties
+.env
+.env.*
+
+# Generated Android packages
+*.apk
+*.aab
+
+# User-exported workout data and local databases
+woutx-backup*.json
+woutx-workout-history*.csv
+*.db
+*.sqlite
+*.sqlite3
